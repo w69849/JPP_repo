@@ -18,6 +18,11 @@ let main _ =
     //Lab06.Zadanie3.run()
     //Lab06.Zadanie4.run()
     //Lab06.Zadanie5.run()
-    Lab06.Zadanie6.run()
+    //Lab06.Zadanie6.run()
+
+    //Lab07.Zadanie1.run()
+    //Lab07.Zadanie2.run()
+
+    Lab08.Zadanie.run()
 
     0

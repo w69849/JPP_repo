@@ -7,6 +7,9 @@
   </PropertyGroup>
 
   <ItemGroup>
+    <Compile Include="Lab08\Zadanie.fs" />
+    <Compile Include="Lab07\Zadanie2.fs" />
+    <Compile Include="Lab07\Zadanie1.fs" />
     <Compile Include="Lab06\Zadanie6.fs" />
     <Compile Include="Lab06\Zadanie5.fs" />
     <Compile Include="Lab06\Zadanie4.fs" />
