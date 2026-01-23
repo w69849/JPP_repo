@@ -52,3 +52,9 @@ CodeCoverage/
 *.VisualState.xml
 TestResult.xml
 nunit-*.xml
+
+# Github Copilot
+.copilot/
+copilot.json
+
+.vs/

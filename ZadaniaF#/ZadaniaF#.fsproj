@@ -1,0 +1,28 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <RootNamespace>ZadaniaF_</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Include="Lab06\Zadanie6.fs" />
+    <Compile Include="Lab06\Zadanie5.fs" />
+    <Compile Include="Lab06\Zadanie4.fs" />
+    <Compile Include="Lab06\Zadanie3.fs" />
+    <Compile Include="Lab06\Zadanie2.fs" />
+    <Compile Include="Lab06\Zadanie1.fs" />
+    <Compile Include="Lab05\Zadanie5.fs" />
+    <Compile Include="Lab05\Zadanie4.fs" />
+    <Compile Include="Lab05\Zadanie3.fs" />
+    <Compile Include="Lab05\Zadanie2.fs" />
+    <Compile Include="Lab05\Zadanie1.fs" />
+    <Compile Include="Lab04\Zadanie4.fs" />
+    <Compile Include="Lab04\Zadanie3.fs" />
+    <Compile Include="Lab04\Zadanie2.fs" />
+    <Compile Include="Lab04\Zadanie1.fs" />
+    <Compile Include="Program.fs" />
+  </ItemGroup>
+
+</Project>
